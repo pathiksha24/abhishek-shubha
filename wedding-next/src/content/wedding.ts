@@ -26,7 +26,7 @@ type Venue = {
 
 export const wedding = {
   /** Your final website address (used for link previews and sharing). */
-  siteUrl: "https://your-domain.com",
+  siteUrl: "https://abhishek-shubha.netlify.app",
 
   couple: {
     groom: {
