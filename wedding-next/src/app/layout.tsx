@@ -9,6 +9,8 @@ const sans = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"],
 const script = Pinyon_Script({ subsets: ["latin"], weight: "400", variable: "--font-script" });
 
 const title = "Abhishek & Shubha · Wedding Invitation · 23 December 2026";
+const shareTitle = "✨ You're Invited to the Wedding of Abhishek & Shubha 💍";
+const shareDescription = "Dhaara Muhurtha · Wed, 23 Dec 2026 · 8:00 AM · Sri Panchadurga Parameshwari Temple, Kakyapadavu. Your blessings are our only gift 🙏";
 const description =
   "Join us for the wedding of Abhishek and Shubha. Dhaara Muhurtha on Wednesday, 23 December 2026 at 8:00 AM, Sri Panchadurga Parameshwari Temple, Kakyapadavu.";
 
@@ -21,12 +23,14 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg" },
   openGraph: {
     type: "website",
-    title: "Abhishek & Shubha – Wedding Invitation",
-    description: "Dhaara Muhurtha · Wednesday, 23 December 2026 · 8:00 AM · Kakyapadavu",
+    url: "/",
+    siteName: "Abhishek & Shubha",
+    title: shareTitle,
+    description: shareDescription,
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Wedding invitation of Abhishek and Shubha" }],
     locale: "en_IN",
   },
-  twitter: { card: "summary_large_image", title: "Abhishek & Shubha – Wedding Invitation", description, images: ["/og-image.jpg"] },
+  twitter: { card: "summary_large_image", title: shareTitle, description: shareDescription, images: ["/og-image.jpg"] },
 };
 
 export const viewport: Viewport = { themeColor: "#2a080c", width: "device-width", initialScale: 1, viewportFit: "cover" };
