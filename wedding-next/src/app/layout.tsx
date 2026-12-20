@@ -27,10 +27,10 @@ export const metadata: Metadata = {
     siteName: "Abhishek & Shubha",
     title: shareTitle,
     description: shareDescription,
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Wedding invitation of Abhishek and Shubha" }],
+    images: [{ url: "/og-invite.jpg", width: 1200, height: 630, alt: "Wedding invitation of Abhishek and Shubha" }],
     locale: "en_IN",
   },
-  twitter: { card: "summary_large_image", title: shareTitle, description: shareDescription, images: ["/og-image.jpg"] },
+  twitter: { card: "summary_large_image", title: shareTitle, description: shareDescription, images: ["/og-invite.jpg"] },
 };
 
 export const viewport: Viewport = { themeColor: "#2a080c", width: "device-width", initialScale: 1, viewportFit: "cover" };
