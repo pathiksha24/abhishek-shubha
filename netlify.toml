@@ -1,0 +1,8 @@
+# Netlify builds the Next.js invitation in wedding-next/ and publishes its static export.
+[build]
+  base = "wedding-next"
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
