@@ -21,7 +21,7 @@ const jsonLd = {
     name: `${wedding.venues.temple.name}, ${wedding.venues.temple.area}`,
     address: { "@type": "PostalAddress", addressLocality: "Kakyapadavu", addressRegion: "Karnataka", addressCountry: "IN" },
   },
-  image: `${wedding.siteUrl}/og-image.jpg`,
+  image: `${wedding.siteUrl}/og-invite.jpg`,
   description: "Dhaara Muhurtha at 8:00 AM. Reception feast on 27 December 2026 at 12:00 noon, Suvarna Sabhabhavana, Kakyapadavu.",
 };
 
